@@ -1,0 +1,1 @@
+المشروع Android Native Java. لا يوجد Gradle Wrapper داخل الحزمة؛ GitHub Actions يثبت Gradle 8.9 تلقائياً ويبني APK.
